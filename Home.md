@@ -742,3 +742,14 @@ Caching is a technique that stores a copy of a given resource and serves it back
 
 **JMX**
 Java Management Extensions (JMX) is a Java technology that supplies tools for managing and monitoring applications, system objects, devices (such as printers) and service-oriented networks. Those resources are represented by objects called MBeans (for Managed Bean).
+
+**SAFe**
+The Scaled Agile Framework, is a set of organization and workflow patterns intended to guide enterprises in scaling lean and agile practices.
+
+**SCM**
+In software engineering, software configuration management is the task of tracking and controlling changes in the software, part of the larger cross-disciplinary field of configuration management. SCM practices include revision control and the establishment of baselines.
+
+**VCS**
+A component of software configuration management, version control, also known as revision control or source control, is the management of changes to documents, computer programs, large web sites, and other collections of information
+
+**Ansible** is open source software that automates software provisioning, configuration management, and application deployment. Ansible connects via SSH, remote PowerShell or via other remote APIs.
